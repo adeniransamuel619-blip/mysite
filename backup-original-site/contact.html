@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — NIYI SAMUEL, Children's Book Illustrator & Writer</title>
+<meta name="description" content="Get in touch about a children's book illustration, writing, or KDP preparation project.">
+<link rel="canonical" href="https://example.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — NIYI SAMUEL, Children's Book Illustrator & Writer">
+<meta property="og:description" content="Get in touch about a children's book illustration, writing, or KDP preparation project.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact — NIYI SAMUEL, Children's Book Illustrator & Writer">
+<meta name="twitter:description" content="Get in touch about a children's book illustration, writing, or KDP preparation project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>NIYI SAMUEL</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="3d.html">3D</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="process.html">Process</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary">Start Your Story
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="video.html">Video</a>
+    <a href="3d.html">3D</a>
+    <a href="services.html">Services</a>
+    <a href="process.html">Process</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Start Your Story</a>
+  </div>
+</nav>
+
+<div class="page-hero page-hero--sky">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+    <span class="eyebrow" style="color:var(--sky-ink);">Get in touch</span>
+    <h1>Let's create something wonderful.</h1>
+    <p class="lead" style="color:var(--sky-ink);">Tell me a little about your story and I'll follow up within a couple of days.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <div class="form-success" id="formSuccess">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        Thanks — your project inquiry looks good. (This is a front-end preview; connect a form backend to actually send it.)
+      </div>
+      <form class="form-card" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" data-required>
+            <div class="field-error">Enter your name</div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@email.com" data-required>
+            <div class="field-error">Enter a valid email</div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType" data-required>
+              <option value="">Choose one</option>
+              <option>Children's Book Illustration</option>
+              <option>Children's Book Writing</option>
+              <option>Character Design</option>
+              <option>Book Cover</option>
+              <option>Storybook Illustration</option>
+              <option>Coloring Book</option>
+              <option>KDP Formatting</option>
+              <option>Other</option>
+            </select>
+            <div class="field-error">Choose a project type</div>
+          </div>
+          <div class="field">
+            <label for="bookTitle">Book title <span style="font-weight:400;color:var(--navy-soft);">(if you have one)</span></label>
+            <input type="text" id="bookTitle" name="bookTitle" placeholder="Working title">
+          </div>
+        </div>
+        <div class="field">
+          <label for="pageCount">Estimated page count</label>
+          <input type="text" id="pageCount" name="pageCount" placeholder="e.g. 24 or 32 pages">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your story..." data-required></textarea>
+          <div class="field-error">Tell me a bit about your project</div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Project Inquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="reveal">
+      <div class="info-card">
+        <h3>Contact details</h3>
+        <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg>[email]</div>
+        <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>[location]</div>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3v11.5a3.5 3.5 0 11-3.5-3.5"/><path d="M15 3c0 3 2 5 5 5"/></svg></a>
+          <a href="#" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="7" height="10" rx="1"/><path d="M14 17V7h4a3 3 0 010 6h-4M13 11h9"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 20l3-11m2 4c2 0 3-1.5 3-3.5S15.5 6 13 6c-2.8 0-4.2 2-4 4"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2 2 0 014 0V17M12 12.5V17"/></svg></a>
+        </div>
+      </div>
+      <div class="feature-card">
+        <h3 style="font-size:17px;">What happens next</h3>
+        <p style="margin-top:10px;">I'll read your message and reply within a couple of days with next steps, or a few questions to help scope your project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo"><span class="dot" style="width:11px;height:11px;border-radius:50%;background:var(--coral);display:inline-block;"></span>NIYI SAMUEL</div>
+      <p class="footer-desc">Illustrator, writer, and storyteller creating imaginative worlds for young readers.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3v11.5a3.5 3.5 0 11-3.5-3.5"/><path d="M15 3c0 3 2 5 5 5"/></svg></a>
+        <a href="#" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="7" height="10" rx="1"/><path d="M14 17V7h4a3 3 0 010 6h-4M13 11h9"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 20l3-11m2 4c2 0 3-1.5 3-3.5S15.5 6 13 6c-2.8 0-4.2 2-4 4"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2 2 0 014 0V17M12 12.5V17"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h5>Explore</h5>
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="video.html">Video</a><a href="3d.html">3D</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col"><h5>Services</h5>
+      <a href="illustration.html">Illustration</a><a href="writing.html">Writing</a><a href="services.html">Character design</a><a href="services.html">Book covers</a><a href="services.html">KDP preparation</a>
+    </div>
+    <div class="footer-col"><h5>Contact</h5>
+      <a href="contact.html">[email]</a><a href="contact.html">[location]</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 NIYI SAMUEL. All rights reserved.</span>
+    <span>Where stories come alive.</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>
