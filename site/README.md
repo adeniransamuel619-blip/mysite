@@ -83,7 +83,7 @@ than it is wide, so covers aren't cropped square.
 - Put your form service URL in `FORM_ENDPOINT` at the top of `assets/main.js`.
 - Add your public email and social profile links to the footer (`footer` in each page).
 - Check the About figures (50+, 100+, 20+, 5+) are accurate.
-- Replace `https://example.com` with your real domain.
+- The pages use `https://niyi-samuel.vercel.app`. Change it if you add your own domain.
 
 ## Video
 
